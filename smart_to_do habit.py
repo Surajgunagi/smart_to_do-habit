@@ -1,9 +1,9 @@
 # Simple Smart To-Do & Habit Companion
-# No classes – only lists, dictionaries, and simple logic
 
-tasks = []            # each task: {"title": "Buy milk", "done_day": 2}
-habits = {}           # each habit: {"streak": x, "last_done_day": y}
-current_day = 1       # day counter
+
+tasks = []            
+habits = {}           
+current_day = 1       
 
 
 # ---------------- TASK FUNCTIONS ------------------
@@ -108,13 +108,13 @@ def wellness_insight():
     print(f"Overall wellness: {score}%")
 
     if score >= 85:
-        print("🔥 Excellent! You're very consistent!")
+        print(" Excellent! You're very consistent!")
     elif score >= 60:
-        print("🙂 Good job, keep improving.")
+        print(" Good job, keep improving.")
     elif score >= 40:
-        print("😐 Average—focus on key habits/tasks.")
+        print(" Average—focus on key habits/tasks.")
     else:
-        print("😔 Tough day, try smaller goals tomorrow.")
+        print(" Tough day, try smaller goals tomorrow.")
     print("------------------------\n")
 
 
@@ -153,3 +153,4 @@ while True:
         break
     else:
         print("Invalid choice, try again.")
+
